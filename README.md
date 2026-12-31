@@ -35,6 +35,11 @@ The interface is in Indonesian. Texts are machine-extracted and may contain erro
 
 React, TypeScript, Vite, Tailwind CSS and pdf.js on the web; Node.js and Express for the API; Expo for mobile; deployed on Vercel.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
